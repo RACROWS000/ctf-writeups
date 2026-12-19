@@ -1,4 +1,4 @@
-# HTB Darkness: when the build server holds the keys to the domain
+# HTB Darkness
 
 Machine: Darkness (HTB, Easy)
 Domain: `DARKNESS.HTB` / DC01
